@@ -1,0 +1,14 @@
+{
+  "sheet": "assets/fish-cards/generated/fish-card-sheet.png?v=20260427",
+  "minnow": { "col": 0, "row": 0 },
+  "bigLarry": { "col": 1, "row": 0 },
+  "bootfin": { "col": 2, "row": 0 },
+  "chunker": { "col": 3, "row": 0 },
+  "professorGills": { "col": 0, "row": 1 },
+  "slimePike": { "col": 1, "row": 1 },
+  "mudMustache": { "col": 2, "row": 1 },
+  "chungus": { "col": 3, "row": 1 },
+  "theRock": { "col": 0, "row": 2 },
+  "seaMonster": { "col": 1, "row": 2 },
+  "monsterTooth": { "col": 2, "row": 2 }
+}

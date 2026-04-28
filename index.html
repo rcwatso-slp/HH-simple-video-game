@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Fisher Stick Joe is a tiny browser fishing game where Joe tries to catch the legendary Chungus."
+    />
+    <title>Fisher Stick Joe</title>
+    <link rel="stylesheet" href="style.css?v=20260427" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="top-banner">
+        <div>
+          <p class="eyebrow">First playable prototype</p>
+          <h1>Fisher Stick Joe</h1>
+          <p class="subtitle">
+            A goofy little fishing game about Joe, one lake, and a very large fish named
+            Chungus.
+          </p>
+        </div>
+        <div class="banner-pills">
+          <div class="banner-pill" id="location-status">Camp</div>
+          <div class="banner-pill" id="save-status">Loading save...</div>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="game-panel" aria-labelledby="game-title">
+          <div class="panel-head">
+            <div>
+              <p class="section-kicker">Lake scene</p>
+              <h2 id="game-title">Joe’s fishing day</h2>
+            </div>
+            <div class="panel-actions">
+              <button id="start-button" class="primary-btn" type="button">Start Fishing</button>
+              <button id="shop-button" class="ghost-btn" type="button">Shop</button>
+              <button id="restart-button" class="ghost-btn" type="button">Restart Day</button>
+            </div>
+          </div>
+
+          <div class="canvas-wrap">
+            <canvas id="game-canvas" width="960" height="540" aria-label="Fisher Stick Joe game"></canvas>
+            <div class="overlay screen-overlay" id="start-screen">
+              <div class="overlay-card">
+                <p class="overlay-kicker">Welcome to the lake</p>
+                <h3>Help Joe catch Chungus</h3>
+                <p>
+                  Move between spots, cast with <strong>E</strong>, and press <strong>C</strong>
+                  when the catch meter lands in the zone. If Joe snags the hook, alternate
+                  <strong>Left / Right</strong> or <strong>E / C</strong> to tug it free.
+                </p>
+                <button id="start-button-2" class="primary-btn" type="button">Start Fishing</button>
+              </div>
+            </div>
+
+            <div class="overlay screen-overlay hidden" id="win-screen" aria-live="polite">
+              <div class="overlay-card">
+                <p class="overlay-kicker">Victory</p>
+                <h3>Chungus has been caught</h3>
+                <p id="win-copy">
+                  Joe has a trophy for the wall now. The lake will never forget this day.
+                </p>
+                <button id="win-restart-button" class="primary-btn" type="button">Play Again</button>
+              </div>
+            </div>
+
+            <div class="overlay screen-overlay hidden" id="lose-screen" aria-live="polite">
+              <div class="overlay-card">
+                <p class="overlay-kicker">Exhausted</p>
+                <h3>Joe collapsed from tiredness</h3>
+                <p>
+                  He wakes up back at camp with a fresh energy bar. Fishing is hard work.
+                </p>
+                <button id="lose-restart-button" class="primary-btn" type="button">Try Again</button>
+              </div>
+            </div>
+
+            <div class="overlay screen-overlay hidden" id="catch-screen" aria-live="polite">
+              <div class="catch-card" id="catch-card">
+                <button
+                  class="catch-card-close"
+                  id="catch-card-close"
+                  type="button"
+                  aria-label="Close catch card"
+                >
+                  ×
+                </button>
+                <div class="catch-card-art" id="catch-card-art" aria-hidden="true"></div>
+                <div class="catch-card-copy">
+                  <p class="overlay-kicker" id="catch-card-rarity">Catch Card</p>
+                  <h3 id="catch-card-name">Minnow</h3>
+                  <p id="catch-card-desc">A tiny fish with huge confidence.</p>
+                  <div class="catch-card-stats">
+                    <span class="pill" id="catch-card-difficulty">Easy</span>
+                    <span class="pill" id="catch-card-energy">Energy 8</span>
+                  </div>
+                  <p class="catch-card-quote" id="catch-card-quote">
+                    Woah, that thing looks illegal.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <aside class="sidebar">
+          <section class="card hud-card">
+            <h3>Status</h3>
+            <div class="hud-grid">
+              <div>
+                <span class="label">Energy</span>
+                <div class="energy-bar" aria-label="Energy meter">
+                  <div id="energy-fill" class="energy-fill"></div>
+                </div>
+                <div class="small-note" id="energy-text">200 / 200</div>
+              </div>
+              <div>
+                <span class="label">Location</span>
+                <div class="stat-value" id="spot-label">Camp</div>
+              </div>
+              <div>
+                <span class="label">Fish caught</span>
+                <div class="stat-value" id="fish-count">0</div>
+              </div>
+              <div>
+                <span class="label">Ever caught Chungus</span>
+                <div class="stat-value" id="wall-status">Nope</div>
+              </div>
+              <div>
+                <span class="label">The Rock</span>
+                <div class="stat-value" id="rock-status">Not yet</div>
+              </div>
+            </div>
+          </section>
+
+          <section class="card message-card">
+            <h3>Message</h3>
+            <p id="message-text" class="message-text">Press Start Fishing to begin.</p>
+          </section>
+
+          <section class="card inventory-card">
+            <div class="card-head">
+              <h3>Inventory / Trophy Wall</h3>
+              <span class="pill" id="best-run-pill">Best run: 0</span>
+            </div>
+            <div id="inventory-list" class="inventory-list"></div>
+          </section>
+
+          <section class="card shop-card hidden" id="shop-card" aria-labelledby="shop-title">
+            <div class="card-head">
+              <div>
+                <h3 id="shop-title">Bait & Tackle Shop</h3>
+                <p class="small-note">Fresh tackle, fair-ish prices.</p>
+              </div>
+              <span class="pill" id="shop-coins">0 Coins</span>
+            </div>
+
+            <div class="shop-grid">
+              <div class="shop-section">
+                <h4>Available poles</h4>
+                <div id="shop-available-poles" class="shop-list"></div>
+              </div>
+
+              <div class="shop-section">
+                <h4>Owned poles</h4>
+                <div id="shop-owned-poles" class="shop-list"></div>
+              </div>
+
+              <div class="shop-section">
+                <h4>Sell fish</h4>
+                <div id="shop-sell-fish" class="shop-list"></div>
+              </div>
+
+              <div class="shop-section">
+                <h4>Trophies</h4>
+                <div id="shop-trophies" class="shop-list"></div>
+              </div>
+
+              <div class="shop-actions">
+                <button id="leave-shop-button" class="primary-btn" type="button" data-action="leave-shop">
+                  Leave Shop
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <section class="card controls-card">
+            <h3>Controls</h3>
+            <ul class="controls-list">
+              <li><strong>Left / Right</strong> move Joe between spots</li>
+              <li><strong>Space</strong> jump for fun</li>
+              <li><strong>E</strong> cast or interact</li>
+              <li><strong>C</strong> stop the catch meter</li>
+              <li><strong>Left / Right</strong> or <strong>E / C</strong> tug snagged hooks free</li>
+              <li><strong>Shop</strong> opens the Bait & Tackle Shop</li>
+              <li><strong>R</strong> rest at camp and restore energy</li>
+              <li><strong>Enter</strong> restart on the end screens</li>
+            </ul>
+          </section>
+        </aside>
+      </main>
+    </div>
+
+    <script type="module" src="js/main.js?v=20260427f"></script>
+  </body>
+</html>

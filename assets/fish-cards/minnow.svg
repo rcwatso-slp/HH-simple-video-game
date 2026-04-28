@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Minnow</title>
+  <desc id="desc">A small silver minnnow with a big eye and hand-drawn shading.</desc>
+  <rect width="900" height="520" fill="#f7f3ea"/>
+  <path d="M110 315c0-78 91-144 223-144 116 0 223 46 333 109 36 20 82 25 135 17-45 42-90 72-136 90-98 39-203 61-331 61-137 0-224-47-224-133z" fill="#f6f2ea"/>
+  <path d="M110 315c0-78 91-144 223-144 116 0 223 46 333 109 36 20 82 25 135 17-45 42-90 72-136 90-98 39-203 61-331 61-137 0-224-47-224-133z" fill="none" stroke="#2f2f2d" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M138 321c84 29 150 49 202 58 78 14 163 17 252 10 68-5 136-17 204-40-53-28-100-60-138-96-45-42-92-66-145-81-64-18-136-27-217-20-64 6-116 28-154 67-31 31-43 59-41 102z" fill="#8fa3a3" opacity="0.88"/>
+  <path d="M138 321c84 29 150 49 202 58 78 14 163 17 252 10 68-5 136-17 204-40-53-28-100-60-138-96-45-42-92-66-145-81-64-18-136-27-217-20-64 6-116 28-154 67-31 31-43 59-41 102z" fill="none" stroke="#2f2f2d" stroke-width="8" stroke-linejoin="round" opacity="0.5"/>
+  <path d="M195 295c26-67 87-109 169-124 69-13 149-8 228 14" fill="none" stroke="#fff3e9" stroke-width="16" stroke-linecap="round" opacity="0.85"/>
+  <path d="M152 285c31 33 67 54 108 66 41 12 85 18 131 18" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity="0.65"/>
+  <circle cx="208" cy="270" r="16" fill="#fefefe"/>
+  <circle cx="208" cy="270" r="8" fill="#24313a"/>
+  <path d="M163 297c-12 0-21-8-21-16 0-6 8-10 17-10" fill="none" stroke="#2f2f2d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M160 322c24 2 43-3 58-15" fill="none" stroke="#2f2f2d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M638 255c72 26 126 54 168 83" fill="none" stroke="#2f2f2d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M785 241c-5 16-12 33-23 52-11 19-22 34-35 46" fill="none" stroke="#2f2f2d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M540 165c-8 20-14 37-16 52" fill="none" stroke="#2f2f2d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M563 169c-9 19-16 37-19 54" fill="none" stroke="#2f2f2d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M586 174c-10 20-18 39-22 57" fill="none" stroke="#2f2f2d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M610 179c-10 22-18 43-23 61" fill="none" stroke="#2f2f2d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M635 184c-11 23-19 45-25 64" fill="none" stroke="#2f2f2d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M635 185c-14 20-26 39-36 56-12 19-26 35-42 49" fill="none" stroke="#2f2f2d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M383 398c26-3 46-8 60-16" fill="none" stroke="#2f2f2d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M88 424h90" fill="none" stroke="#2f2f2d" stroke-width="7" stroke-linecap="round" opacity="0.6"/>
+</svg>

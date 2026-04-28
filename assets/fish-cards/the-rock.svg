@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">The Rock</title>
+  <desc id="desc">A grumpy rock with a fishing hook stuck in it.</desc>
+  <rect width="900" height="520" fill="#f4efe1"/>
+  <ellipse cx="440" cy="422" rx="250" ry="26" fill="#e3ddcc"/>
+  <path d="M180 330c12-90 77-168 178-184 85-14 186 20 233 94 29 44 32 97 18 147-11 37-32 55-69 67-61 20-122 26-185 19-58-7-122-16-165-57-22-21-30-46-26-86z" fill="#9e9c8f" stroke="#2e2d2a" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M210 297c12-56 57-105 111-116" fill="none" stroke="#7d7a6e" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="364" cy="287" r="35" fill="#f4efe1"/>
+  <circle cx="490" cy="287" r="35" fill="#f4efe1"/>
+  <circle cx="364" cy="287" r="17" fill="#111"/>
+  <circle cx="490" cy="287" r="17" fill="#111"/>
+  <path d="M324 238c29-25 51-31 81-26" fill="none" stroke="#2e2d2a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M524 238c-29-25-51-31-81-26" fill="none" stroke="#2e2d2a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M547 173c33 7 52 29 56 61" fill="none" stroke="#2e2d2a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M581 236c19-12 34-17 45-14" fill="none" stroke="#2e2d2a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M525 294c-5 27-14 46-28 61" fill="none" stroke="#2e2d2a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M503 353c-7 8-14 16-21 27" fill="none" stroke="#2e2d2a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M110 452h190" fill="none" stroke="#2e2d2a" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+</svg>

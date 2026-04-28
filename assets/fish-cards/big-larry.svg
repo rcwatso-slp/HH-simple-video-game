@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Big Larry</title>
+  <desc id="desc">A smug green fish with a mustache and an anchor tattoo.</desc>
+  <rect width="900" height="520" fill="#efe8d8"/>
+  <path d="M110 310c0-75 96-139 236-139 111 0 219 33 328 100 42 26 95 35 156 29-48 37-95 63-142 79-98 34-211 52-338 52-146 0-240-42-240-121z" fill="#a4bc67" stroke="#2f2f2d" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M110 310c0-75 96-139 236-139 111 0 219 33 328 100 42 26 95 35 156 29-48 37-95 63-142 79-98 34-211 52-338 52-146 0-240-42-240-121z" fill="#8ca649" opacity="0.55"/>
+  <path d="M146 297c78 26 156 45 238 53 86 8 173 4 259-10 78-12 151-34 219-65-55-30-99-58-132-82-47-35-101-59-161-74-53-14-111-18-174-13-74 6-134 28-181 63-41 31-63 65-68 128z" fill="#c7d48d" opacity="0.42"/>
+  <path d="M196 279c38-60 99-95 181-105 66-9 135-5 207 13" fill="none" stroke="#fff8d7" stroke-width="15" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="237" cy="259" r="18" fill="#fefefe"/>
+  <circle cx="237" cy="259" r="9" fill="#24313a"/>
+  <path d="M194 283c22 1 40-3 53-12" fill="none" stroke="#2f2f2d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M260 347c17-7 39-10 66-9" fill="none" stroke="#2f2f2d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M516 265c74 26 130 54 171 84" fill="none" stroke="#2f2f2d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M669 257c-8 19-16 37-24 53" fill="none" stroke="#2f2f2d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M545 171c-10 19-17 37-21 55" fill="none" stroke="#2f2f2d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M569 176c-10 20-18 39-22 57" fill="none" stroke="#2f2f2d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M594 181c-10 21-18 41-24 60" fill="none" stroke="#2f2f2d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M618 186c-11 23-20 45-26 64" fill="none" stroke="#2f2f2d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M642 191c-11 23-20 45-26 64" fill="none" stroke="#2f2f2d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M287 362c26 34 54 40 84 18" fill="none" stroke="#2f2f2d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M317 373c-10 16-17 32-20 46" fill="none" stroke="#2f2f2d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M304 413c18 1 31 6 40 15" fill="none" stroke="#2f2f2d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M696 291c-16 8-30 16-43 24" fill="none" stroke="#2f2f2d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M333 253c12 4 25 10 39 18" fill="none" stroke="#2f2f2d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M376 348c8 4 13 9 16 15" fill="none" stroke="#2f2f2d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M650 401h90" fill="none" stroke="#2f2f2d" stroke-width="7" stroke-linecap="round" opacity="0.6"/>
+  <path d="M212 294c24-16 44-17 59-2" fill="none" stroke="#2f2f2d" stroke-width="14" stroke-linecap="round"/>
+  <path d="M214 298c28 2 47 10 58 24" fill="none" stroke="#2f2f2d" stroke-width="14" stroke-linecap="round"/>
+  <path d="M515 282c4-17 17-31 38-41" fill="none" stroke="#2f2f2d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M526 305c-24 8-39 23-43 45" fill="none" stroke="#2f2f2d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M311 320c18 8 32 19 43 33" fill="none" stroke="#2f2f2d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M379 310c11-12 27-20 48-23" fill="none" stroke="#2f2f2d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M384 328c8 7 14 17 17 29" fill="none" stroke="#2f2f2d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M355 264l4 8 10-1 7-6 1-9-7-6-10 1-5 6z" fill="#2f2f2d"/>
+  <path d="M323 299c10 8 14 19 12 34" fill="none" stroke="#2f2f2d" stroke-width="6" stroke-linecap="round"/>
+</svg>
