@@ -315,13 +315,10 @@ canvas {
   position: absolute;
   top: 0;
   left: 0;
-  width: 400%;
-  height: 300%;
+  width: calc(var(--card-cols, 4) * 100%);
+  height: calc(var(--card-rows, 3) * 100%);
   max-width: none;
-  transform: translate(
-    calc(var(--card-col, 0) * -25%),
-    calc(var(--card-row, 0) * -33.333333%)
-  );
+  transform: translate(var(--card-x-offset, 0%), var(--card-y-offset, 0%));
   transform-origin: top left;
 }
 

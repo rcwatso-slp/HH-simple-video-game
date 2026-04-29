@@ -9,7 +9,7 @@ export const LOCATIONS = [
     anchorY: 404,
     canFish: true,
     scene: 'camp',
-    fishBias: { minnow: 8, mudMustache: 4, bigLarry: -3, chungus: -1, theRock: -2 },
+    fishBias: { minnow: 8, mudMustache: 4, babyShark: 1, bigLarry: -3, chungus: -1, theRock: -2 },
     snagChance: 0,
   },
   {
@@ -19,7 +19,7 @@ export const LOCATIONS = [
     anchorY: 392,
     canFish: true,
     scene: 'dock',
-    fishBias: { minnow: 12, bootfin: 6, mudMustache: 2, theRock: 0 },
+    fishBias: { minnow: 12, bootfin: 6, mudMustache: 2, babyShark: 2, hammerheadHank: -1, theRock: 0 },
     snagChance: 0.02,
   },
   {
@@ -29,7 +29,7 @@ export const LOCATIONS = [
     anchorY: 398,
     canFish: true,
     scene: 'shore',
-    fishBias: { minnow: 6, bigLarry: 2, chunker: 4, professorGills: 4, chungus: 1 },
+    fishBias: { minnow: 6, bigLarry: 2, chunker: 4, professorGills: 4, babyShark: 2, hammerheadHank: 1, chungus: 1 },
     snagChance: 0.03,
   },
   {
@@ -39,7 +39,7 @@ export const LOCATIONS = [
     anchorY: 401,
     canFish: true,
     scene: 'reeds',
-    fishBias: { minnow: 4, slimePike: 7, professorGills: 2, mudMustache: 5 },
+    fishBias: { minnow: 4, slimePike: 7, professorGills: 2, mudMustache: 5, babyShark: 1, hammerheadHank: 1 },
     snagChance: 0.05,
   },
   {
@@ -49,7 +49,7 @@ export const LOCATIONS = [
     anchorY: 389,
     canFish: true,
     scene: 'log',
-    fishBias: { bigLarry: 6, bootfin: 4, chunker: 2, theRock: 2 },
+    fishBias: { bigLarry: 6, bootfin: 4, chunker: 2, babyShark: 2, hammerheadHank: 3, grinfin: 2, drowsyWhaleShark: 1, theRock: 2 },
     snagChance: 0.08,
   },
   {
@@ -59,7 +59,7 @@ export const LOCATIONS = [
     anchorY: 382,
     canFish: true,
     scene: 'rocks',
-    fishBias: { slimePike: 6, theRock: 10, chungus: 2, bootfin: 1 },
+    fishBias: { slimePike: 6, babyShark: 1, hammerheadHank: 4, grinfin: 3, drowsyWhaleShark: 2, theRock: 10, chungus: 2, bootfin: 1 },
     snagChance: 0.18,
   },
 ];

@@ -348,6 +348,10 @@ export function createUI() {
       crown: '👑',
       stone: '🪨',
       monster: '🦷',
+      shark: '🦈',
+      hammer: '⌒',
+      teeth: '▵',
+      spots: '◌',
     }[fish.visual.accessory] ?? '•';
 
     const fallbackMarkup = `
@@ -363,6 +367,10 @@ export function createUI() {
     `;
 
     if (asset) {
+      const cols = asset.cols ?? 4;
+      const rows = asset.rows ?? 3;
+      const xOffset = -asset.col * (100 / cols);
+      const yOffset = -asset.row * (100 / rows);
       return `
         <div class="catch-card-art-stack">
           <img
@@ -370,7 +378,7 @@ export function createUI() {
             data-fish-card-image
             src="${asset.src}"
             alt="${fish.name}"
-            style="--card-col: ${asset.col}; --card-row: ${asset.row};"
+            style="--card-cols: ${cols}; --card-rows: ${rows}; --card-x-offset: ${xOffset}%; --card-y-offset: ${yOffset}%;"
           />
         </div>
       `;
