@@ -1,7 +1,7 @@
 // main.js is just the bootstrap file.
 // It wires together the DOM UI and the game state machine.
 
-import { createGame } from './game.js';
+import { createGame } from './game.js?v=20260429b';
 import { createUI } from './ui.js';
 import { loadSave } from './storage.js';
 

@@ -20,6 +20,13 @@ const SPRITE_FRAME_SIZE = 48;
 const SPRITE_FRAME_HEIGHT = 48;
 const REALISTIC_JOE_COLS = 4;
 const REALISTIC_JOE_ROWS = 6;
+const REALISTIC_JOE_POSES = {
+  cast: { row: 2, frame: 0 },
+  reel: { row: 3, frame: 0 },
+  tugReady: { row: 4, frame: 0 },
+  tugPull: { row: 4, frame: 1 },
+  tugStuck: { row: 4, frame: 3 },
+};
 
 export function createGame({ canvas, ui, save }) {
   const ctx = canvas.getContext('2d');
@@ -1464,14 +1471,19 @@ export function createGame({ canvas, ui, save }) {
 
     if (state.mode === 'tug') {
       const tugState = tugMinigame.getState();
-      const frame = tugState.lastOutcome === 'ready' ? 1 : Math.floor(state.time * 7) % REALISTIC_JOE_COLS;
-      return { row: 4, frame, flipX: getCastDirection() < 0 };
+      const pose =
+        tugState.lastOutcome === 'overpull'
+          ? REALISTIC_JOE_POSES.tugStuck
+          : tugState.lastOutcome === 'steady' || tugState.lastOutcome === 'rhythmic'
+            ? REALISTIC_JOE_POSES.tugPull
+            : REALISTIC_JOE_POSES.tugReady;
+      return { ...pose, flipX: getCastDirection() < 0 };
     }
     if (state.mode === 'waiting') {
-      return { row: 2, frame: 3, flipX: getCastDirection() < 0 };
+      return { ...REALISTIC_JOE_POSES.cast, flipX: getCastDirection() < 0 };
     }
     if (state.mode === 'minigame' || state.mode === 'catch-card') {
-      return { row: 3, frame: 2, flipX: getCastDirection() < 0 };
+      return { ...REALISTIC_JOE_POSES.reel, flipX: getCastDirection() < 0 };
     }
     if (state.mode === 'resting') {
       return { row: 5, frame: Math.floor(state.time * 3) % REALISTIC_JOE_COLS, flipX: false };
